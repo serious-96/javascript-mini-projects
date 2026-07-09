@@ -59,4 +59,4 @@ These projects were created as part of my journey to become a Full Stack MERN De
 
 **Jayaprakash Sahoo**
 
-GitHub: https://github.com/serious-96
+GitHub: https://github.com/jayaprakashsahoo-codes
